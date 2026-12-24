@@ -1,5 +1,5 @@
 <footer>
-    <div class="container" id="footer-container">
+    <div class="container">
         <!--language options-->
         {% if page.layout != 'index' %}
             {% assign posts=site.posts | where:"lang-ref", page.lang-ref | sort: 'lang' %}
@@ -19,8 +19,8 @@
             {% endif %}
         {% endif %}
     <hr/>
-    <p id="copyright" class="mt-2">
-        &#169; Calum Mackervoy 2018. All Rights Reserved.
+    <p class="mt-2">
+        &#169; Calum Mackervoy 2018-2026. All Rights Reserved.
     </p>
     </div>
 </footer>
